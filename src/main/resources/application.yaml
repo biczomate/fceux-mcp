@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: fceux-mcp
+  ai:
+    mcp:
+      server:
+        protocol: STATELESS
